@@ -1,6 +1,6 @@
 # Logistae marketing site: source
 
-The source for the Logistae marketing site (served at complao.com). The site itself lives in
+The source for the Logistae marketing site (served at logistae.com). The site itself lives in
 `artifacts/complao/`; the workspace configuration and the shared API client package are
 included so the original imports resolve.
 
@@ -26,7 +26,7 @@ PORT=5173 BASE_PATH=/ pnpm --filter @workspace/complao run build
 ```
 
 Copy the contents of `artifacts/complao/dist/public/` into the root of the
-`logistae/marketing-site` repo, keep its `CNAME` (complao.com) and `.nojekyll` files, then
+`logistae/marketing-site` repo, keep its `CNAME` (logistae.com) and `.nojekyll` files, then
 commit and push to `main`.
 
 ## Brand
