@@ -1,6 +1,6 @@
 # Photography sources
 
-Industrial context images are illustrative, not Complao client projects or endorsements.
+Industrial context images are illustrative, not Logistae client projects or endorsements.
 
 - `rocket-engine.jpg`: NASA, RS-25 test at Stennis Space Center, October 17, 2023. Source: https://www.nasa.gov/wp-content/uploads/2023/10/s23-059-ssc-20231017-s03041-rs-25-test.jpg
 - `oil-tanker.jpg`: Pexels photo 4606157, aerial tanker at sunset. Source: https://www.pexels.com/photo/4606157/

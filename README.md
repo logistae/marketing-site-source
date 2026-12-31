@@ -26,7 +26,7 @@ PORT=5173 BASE_PATH=/ pnpm --filter @workspace/complao run build
 ```
 
 Copy the contents of `artifacts/complao/dist/public/` into the root of the
-`logistae/marketing-site` repo, keep its `CNAME` (logistae.com) and `.nojekyll` files, then
+`logistae/marketing-site` repo, keep its `CNAME` (www.logistae.com) and `.nojekyll` files, then
 commit and push to `main`.
 
 ## Brand
@@ -41,5 +41,4 @@ commit and push to `main`.
 
 Rebuilt on 4 Dec 2026 from the original Replit export plus the redesign made with Claude
 (23 Nov 2026). The rebuild was checked against the live site: the page text is identical
-and every site-specific style matches. The interactive demo uses fictional sample content
-in the browser, not a live AI service.
+and every site-specific style matches.
