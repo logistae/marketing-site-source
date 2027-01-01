@@ -1,4 +1,4 @@
-import { useEffect, useState, type FormEvent } from "react";
+import { useEffect, useState, type CSSProperties, type FormEvent } from "react";
 import { ArrowRight, Menu, Pause, Play, X } from "lucide-react";
 import "@/landing.css";
 
@@ -18,6 +18,17 @@ const SECTORS = [
   { label: "Maritime energy", src: "images/oil-tanker.jpg", pos: "50% 45%", caption: "Product tanker at anchor, aerial view. Image: Pexels." },
   { label: "Orbital systems", src: "images/satellite.jpg", pos: "55% 50%", caption: "Hubble Space Telescope in orbit. Image: NASA." },
   { label: "Medical devices", src: "images/medical-device.jpg", pos: "50% 50%", caption: "Diagnostic imaging suite. Image: Pexels." },
+];
+
+// Employers the founders have worked for; h is the display height in px.
+const FROM = [
+  { name: "AWS", src: "images/logos/aws.png", h: 30 },
+  { name: "Atlassian", src: "images/logos/atlassian.png", h: 20 },
+  { name: "Accenture", src: "images/logos/accenture.png", h: 26 },
+  { name: "SGS", src: "images/logos/sgs.png", h: 26 },
+  { name: "Bureau Veritas", src: "images/logos/bv.png", h: 42 },
+  { name: "PwC", src: "images/logos/pwc.png", h: 32 },
+  { name: "Coles Group", src: "images/logos/coles.png", h: 24 },
 ];
 
 const WHY = [
@@ -103,6 +114,12 @@ function Hero() {
             <a href="#start" className="btn-light">See Logistae audit your client <ArrowRight size={15} /></a>
             <a href="#why" className="btn-ghost">Why Logistae</a>
           </div>
+        </div>
+        <div className="from cx-rise" style={{ animationDelay: "220ms" }}>
+          <div className="t" id="from-label">Built by people from</div>
+          <ul aria-labelledby="from-label">
+            {FROM.map((f) => <li key={f.name}><img src={`${BASE}${f.src}`} alt={f.name} style={{ "--h": `${f.h}px` } as CSSProperties} /></li>)}
+          </ul>
         </div>
         <div className="proof cx-rise" style={{ animationDelay: "260ms" }}>
           <div><div className="t">Built by</div><div className="d">Technologists and certification leaders</div></div>

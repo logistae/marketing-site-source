@@ -68,7 +68,14 @@
 .cx .btn-light:hover svg { transform: translateX(4px); }
 .cx .btn-ghost { display: inline-flex; align-items: center; height: 48px; padding: 0 24px; border: 1px solid rgba(245,242,235,.5); color: var(--paper); font-size: 15px; font-weight: 500; transition: background .2s; }
 .cx .btn-ghost:hover { background: rgba(245,242,235,.1); }
+.cx-hero .from { margin-top: 40px; padding-top: 20px; border-top: 1px solid rgba(245,242,235,.2); display: flex; flex-wrap: wrap; align-items: center; gap: 14px 40px; }
+.cx-hero .from .t { font-size: 12px; font-weight: 600; letter-spacing: .07em; text-transform: uppercase; color: var(--ver); }
+.cx-hero .from ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 36px; }
+.cx-hero .from li { display: flex; }
+.cx-hero .from img { display: block; width: auto; max-width: none; height: var(--h); opacity: .85; }
+@media (max-width: 600px) { .cx-hero .from .t { flex-basis: 100%; } .cx-hero .from ul { gap: 14px 24px; } .cx-hero .from img { height: calc(var(--h) * .88); } }
 .cx-hero .proof { margin-top: 40px; padding-top: 20px; border-top: 1px solid rgba(245,242,235,.2); display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px 32px; }
+.cx-hero .from + .proof { margin-top: 20px; }
 .cx-hero .proof .t { font-size: 12px; font-weight: 600; letter-spacing: .07em; text-transform: uppercase; color: var(--ver); }
 .cx-hero .proof .d { margin-top: 4px; font-size: 14px; color: rgba(245,242,235,.8); }
 .cx-hero .sectors { margin-top: 24px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: rgba(245,242,235,.15); }
